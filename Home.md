@@ -56,7 +56,7 @@ Añadir el repositorio en pacman.conf:
 
 `fc-cache -f -v`
 
-10. Copia las carpetas **kitty, nwg-panel, rofi, sway y wal** de /donde/clonaste/Sebekdots a /home/user/.config, y la carpeta **dotfiles** a tu directorio **home**
+10. Copia las carpetas **hypr, kitty, nwg-panel, rofi, sway y wal** de /donde/clonaste/Sebekdots a /home/user/.config, y la carpeta **dotfiles** a tu directorio **home**
 
 11. Abre una terminal y entra en la carpeta /home/user/dotfiles/waybar y dale permisos de ejecución a todos los scripts que aparecen allí con el siguiente comando:
 
