@@ -1,4 +1,4 @@
-# Breve guía de instalación de Sebekdots 2.2
+# Breve guía de instalación de Sebekdots
 
 Este es tan sólo un texto muy breve de cómo instalar los dotfiles, y no pretende ser nada más. Para una mejor comprensión de la instalación, visita mi [canal de YouTube](https://www.youtube.com/@DeNoobAProEnLinux)
 
@@ -43,8 +43,8 @@ Añadir el repositorio en pacman.conf:
 
 5. Instalar Dependencias:
 
-* `sudo pacman -S waybar nwg-look nwg-menu swaync rofi swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie`
-* `yay -S hyprlock pywal`
+* `sudo pacman -S waybar nwg-look nwg-menu rofi-wayland swww grim swappy slurp network-manager-applet pacman-contrib trizen blueman kooha udiskie python-pywal`
+* `yay -S hyprlock swaync-git swayosd-git`
 
 6. Crea la carpeta /home/user/Imágenes/Wallpapers y dentro de esa carpeta crea la carpeta "Set", y coloca un wallpaper allí
 
